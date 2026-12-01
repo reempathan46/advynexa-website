@@ -1,0 +1,13 @@
+index.html — Home
+about.html — About
+services.html — Services
+web-development.html — Web Development
+app-development.html — App Development
+software-development.html — Software Development
+digital-marketing.html — Digital Marketing
+video-editing.html — Video Editing
+graphic-design.html — Graphic Design
+motion-graphics.html — Motion Graphics
+portfolio.html — Portfolio
+contact.html — Contact
+founder.html — Founder
